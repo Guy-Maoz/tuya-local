@@ -180,6 +180,7 @@
 - SmartDGM PAC-W11C01 portable air conditioner
 - Sonnenkönig Fresco 140/180 air conditioner
 - Star-Light air conditioner (also confirmed to work with Polar branded devices)
+- Tadiran mini central inverter air conditioner (MY TADIRAN WiFi adapter)
 - Suntec Wellness Coolfixx portable air conditioner
 - Teknopoint Idra Skiv air conditioner
 - Temprium PAC011 air conditioner
